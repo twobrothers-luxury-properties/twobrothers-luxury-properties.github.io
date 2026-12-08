@@ -93,11 +93,12 @@ section{padding:88px 0}
 .card{background:#fff;text-decoration:none;border:1px solid #e7dcc4;display:flex;flex-direction:column;transition:.25s;overflow:hidden}
 .card:hover{transform:translateY(-4px);box-shadow:0 18px 34px -20px rgba(12,27,51,.5);border-color:var(--gold)}
 .card.extra{display:none}.grid.all .card.extra{display:flex}
-.ph{aspect-ratio:4/3;background:var(--navy2) url("assets/logo-w.png") center/55% no-repeat;overflow:hidden}
+.ph{position:relative;aspect-ratio:4/3;background:var(--navy2) url("assets/logo-w.png") center/55% no-repeat;overflow:hidden}
 .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .card:hover .ph img{transform:scale(1.04)}
 .ph.noimg img{display:none}
 .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.badge{position:absolute;top:10px;left:10px;background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 9px}
 .ctype{margin:0 0 4px;color:var(--gold);font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
 .card h3{font-size:1.08rem;color:var(--navy);font-family:var(--sans);font-weight:600;line-height:1.35}
 .cmeta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:.82rem;margin:8px 0 10px;flex-wrap:wrap}
@@ -153,7 +154,7 @@ footer a.site{color:var(--gold2);text-decoration:none}
   <div class="wrap">
     <a href="#top" aria-label="Αρχική"><img src="assets/logo-w.png" alt="Two Brothers Real Estate" width="105" height="38"></a>
     <nav aria-label="Κύριο μενού">
-      <a href="#nea">Νέα ακίνητα</a><a href="#pwliseis">Luxury Properties</a><a href="#epikoinonia">Επικοινωνία</a>
+      <a href="#pwliseis">Luxury Properties</a><a href="#epikoinonia">Επικοινωνία</a>
     </nav>
     <a class="tel" href="tel:+302104441097">☎ 210 444 1097</a>
   </div>
@@ -173,51 +174,6 @@ footer a.site{color:var(--gold2);text-decoration:none}
     </div>
   </section>
 
-  <section id="nea">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="eyebrow">Μόλις ήρθαν</span>
-        <h2>Νέα ακίνητα</h2>
-        <p>Δείτε τα βίντεο και κλείστε ραντεβού για επίσκεψη.</p>
-        <div class="rule"></div>
-      </div>
-      <div class="feats">
-      <article class="feat feat-big">
-        <div class="video"><button type="button" class="yt" data-yt="yqWHpBISreM" aria-label="Αναπαραγωγή βίντεο: Διαμέρισμα 70 τ.μ. · Άγιοι Ανάργυροι"><img src="assets/anargyroi-saloni.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/yqWHpBISreM/hqdefault.jpg'" alt="Βίντεο: Διαμέρισμα 70 τ.μ. · Άγιοι Ανάργυροι" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span></button><noscript><a href="https://www.youtube.com/watch?v=yqWHpBISreM">Δείτε το βίντεο στο YouTube</a></noscript></div>
-        <div class="feat-body">
-          <span class="tag">Ενοικίαση</span>
-          <h3>Διαμέρισμα 70&nbsp;τ.μ.&nbsp;· Άγιοι&nbsp;Ανάργυροι</h3>
-          <p class="addr">Δήλου 5 / Μυκονιάτικα</p>
-          <ul class="facts"><li>Ισόγειο</li><li>70 τ.μ.</li><li>Κατασκευή 1959 · ανακαίνιση 2010</li><li>Ενεργειακή κλάση Δ</li></ul>
-          <div class="feat-foot"><span class="price">€600 / μήνα</span><span class="code">Κωδ. 2737285</span></div>
-          <a class="btn btn-outline" href="https://www.twobrothers.gr/el/properties/2737285" target="_blank" rel="noopener">Δείτε το ακίνητο</a>
-        </div>
-      </article>
-      <article class="feat">
-        <div class="video"><button type="button" class="yt" data-yt="kHCQJCeVy9Y" aria-label="Αναπαραγωγή βίντεο: Διαμέρισμα 55 τ.μ. · Πατήσια"><img src="https://i.ytimg.com/vi/kHCQJCeVy9Y/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/kHCQJCeVy9Y/hqdefault.jpg'" alt="Βίντεο: Διαμέρισμα 55 τ.μ. · Πατήσια" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span></button><noscript><a href="https://www.youtube.com/watch?v=kHCQJCeVy9Y">Δείτε το βίντεο στο YouTube</a></noscript></div>
-        <div class="feat-body">
-          <span class="tag">Ενοικίαση</span>
-          <h3>Διαμέρισμα 55&nbsp;τ.μ.&nbsp;· Πατήσια</h3>
-          <p class="addr">Πάτμου 45, κοντά στην Πλ. Κολιάτσου</p>
-          <ul class="facts"><li>1ος όροφος</li><li>55 τ.μ.</li><li>Ασανσέρ</li><li>550 μ. από ΗΣΑΠ Κάτω Πατήσια</li></ul>
-          <div class="feat-foot"><span class="price">€450 / μήνα</span><span class="code">Κωδ. 2751020</span></div>
-          <a class="btn btn-outline" href="https://www.twobrothers.gr/el/properties/2751020" target="_blank" rel="noopener">Δείτε το ακίνητο</a>
-        </div>
-      </article>
-      <article class="feat">
-        <div class="video"><button type="button" class="yt" data-yt="a6WRGHfFkXE" aria-label="Αναπαραγωγή βίντεο: Διαμέρισμα 55 τ.μ. · Πατήσια"><img src="https://i.ytimg.com/vi/a6WRGHfFkXE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/a6WRGHfFkXE/hqdefault.jpg'" alt="Βίντεο: Διαμέρισμα 55 τ.μ. · Πατήσια" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span></button><noscript><a href="https://www.youtube.com/watch?v=a6WRGHfFkXE">Δείτε το βίντεο στο YouTube</a></noscript></div>
-        <div class="feat-body">
-          <span class="tag">Πώληση</span>
-          <h3>Διαμέρισμα 55&nbsp;τ.μ.&nbsp;· Πατήσια</h3>
-          <p class="addr">Πάτμου 45, κοντά στην Πλ. Κολιάτσου</p>
-          <ul class="facts"><li>1ος όροφος</li><li>55 τ.μ.</li><li>Ασανσέρ</li><li>Ιδανικό για πρώτη κατοικία ή επένδυση</li></ul>
-          <div class="feat-foot"><span class="price">€95.000</span><span class="code">Κωδ. 2751018</span></div>
-          <a class="btn btn-outline" href="https://www.twobrothers.gr/el/properties/2751018" target="_blank" rel="noopener">Δείτε το ακίνητο</a>
-        </div>
-      </article>
-      </div>
-    </div>
-  </section>
 
   <section id="pwliseis">
     <div class="wrap">
@@ -228,13 +184,58 @@ footer a.site{color:var(--gold2);text-decoration:none}
         <div class="rule"></div>
       </div>
       <div class="grid" id="grid">
+      <a class="card" href="https://www.twobrothers.gr/el/properties/2654525" target="_blank" rel="noopener">
+        <div class="ph" role="img" aria-label="Loft, Κυθηρίων - Πανί, Άλιμος"><span class="badge">Πισίνα</span><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2654525/5090631a80054b16887273ce7646dd12.jpg" alt="Loft προς πώληση, Κυθηρίων - Πανί, Άλιμος" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
+        <div class="card-body">
+          <p class="ctype">Loft</p>
+          <h3>Κυθηρίων - Πανί, Άλιμος</h3>
+          <div class="cmeta"><span>153 τ.μ.</span><span>Κωδ. 2654525</span></div>
+          <p class="cprice">€ 895.000</p>
+        </div>
+      </a>
+      <a class="card" href="https://www.twobrothers.gr/el/properties/2662710" target="_blank" rel="noopener">
+        <div class="ph" role="img" aria-label="Μεζονέτα, Κυθηρίων - Πανί, Άλιμος"><span class="badge">Πισίνα</span><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2662710/8d45b06f50f14338b3e817f9307fd73e-thumb.jpeg" alt="Μεζονέτα προς πώληση, Κυθηρίων - Πανί, Άλιμος" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
+        <div class="card-body">
+          <p class="ctype">Μεζονέτα</p>
+          <h3>Κυθηρίων - Πανί, Άλιμος</h3>
+          <div class="cmeta"><span>110 τ.μ.</span><span>Κωδ. 2662710</span></div>
+          <p class="cprice">€ 595.000</p>
+        </div>
+      </a>
       <a class="card" href="https://www.twobrothers.gr/el/properties/2586316" target="_blank" rel="noopener">
-        <div class="ph" role="img" aria-label="Μονοκατοικία, Βάρη - Βάρκιζα"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2586316/e1670b9a16bb4d2498d57f4e864f3e24-thumb.png" alt="Μονοκατοικία προς πώληση, Βάρη - Βάρκιζα" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
+        <div class="ph" role="img" aria-label="Μονοκατοικία, Βάρη - Βάρκιζα"><span class="badge">Πισίνα</span><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2586316/e1670b9a16bb4d2498d57f4e864f3e24-thumb.png" alt="Μονοκατοικία προς πώληση, Βάρη - Βάρκιζα" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
         <div class="card-body">
           <p class="ctype">Μονοκατοικία</p>
           <h3>Βάρη - Βάρκιζα</h3>
           <div class="cmeta"><span>830 τ.μ.</span><span>Κωδ. 2586316</span></div>
           <p class="cprice">€ 4.750.000</p>
+        </div>
+      </a>
+      <a class="card" href="https://www.twobrothers.gr/el/properties/2718198" target="_blank" rel="noopener">
+        <div class="ph" role="img" aria-label="Βίλα, Μηλαδέζα, Βάρη - Βάρκιζα"><span class="badge">Πισίνα</span><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2718198/bd67e9b98c264aeb9e4b6c55a3bcd2f3-thumb.jpg" alt="Βίλα προς πώληση, Μηλαδέζα, Βάρη - Βάρκιζα" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
+        <div class="card-body">
+          <p class="ctype">Βίλα</p>
+          <h3>Μηλαδέζα, Βάρη - Βάρκιζα</h3>
+          <div class="cmeta"><span>252 τ.μ.</span><span>Κωδ. 2718198</span></div>
+          <p class="cprice">€ 750.000</p>
+        </div>
+      </a>
+      <a class="card" href="https://www.twobrothers.gr/el/properties/2467063" target="_blank" rel="noopener">
+        <div class="ph" role="img" aria-label="Μεζονέτα, Πλατεία Δημοκρατίας, Χολαργός"><span class="badge">Πισίνα</span><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2467063/be0ba4e0245f4132a1b8ae9d433bc718-thumb.jpg" alt="Μεζονέτα προς πώληση, Πλατεία Δημοκρατίας, Χολαργός" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
+        <div class="card-body">
+          <p class="ctype">Μεζονέτα</p>
+          <h3>Πλατεία Δημοκρατίας, Χολαργός</h3>
+          <div class="cmeta"><span>175 τ.μ.</span><span>Κωδ. 2467063</span></div>
+          <p class="cprice">€ 700.000</p>
+        </div>
+      </a>
+      <a class="card" href="https://www.twobrothers.gr/el/properties/724425" target="_blank" rel="noopener">
+        <div class="ph" role="img" aria-label="Μεζονέτα, Θρακομακεδόνες, Αχαρνές"><span class="badge">Πισίνα</span><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol724425/Thumb_5e1c39ce-ab22-4c02-b4be-3a65b7ae1ecc.jpeg" alt="Μεζονέτα προς πώληση, Θρακομακεδόνες, Αχαρνές" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
+        <div class="card-body">
+          <p class="ctype">Μεζονέτα</p>
+          <h3>Θρακομακεδόνες, Αχαρνές</h3>
+          <div class="cmeta"><span>269 τ.μ.</span><span>Κωδ. 724425</span></div>
+          <p class="cprice">€ 650.000</p>
         </div>
       </a>
       <a class="card" href="https://www.twobrothers.gr/el/properties/2467162" target="_blank" rel="noopener">
@@ -291,16 +292,7 @@ footer a.site{color:var(--gold2);text-decoration:none}
           <p class="cprice">€ 900.000</p>
         </div>
       </a>
-      <a class="card" href="https://www.twobrothers.gr/el/properties/2654525" target="_blank" rel="noopener">
-        <div class="ph" role="img" aria-label="Loft, Κυθηρίων - Πανί, Άλιμος"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2654525/c65712565f80444186aae2df2ecaa436-thumb.png" alt="Loft προς πώληση, Κυθηρίων - Πανί, Άλιμος" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
-        <div class="card-body">
-          <p class="ctype">Loft</p>
-          <h3>Κυθηρίων - Πανί, Άλιμος</h3>
-          <div class="cmeta"><span>153 τ.μ.</span><span>Κωδ. 2654525</span></div>
-          <p class="cprice">€ 895.000</p>
-        </div>
-      </a>
-      <a class="card" href="https://www.twobrothers.gr/el/properties/2588801" target="_blank" rel="noopener">
+      <a class="card extra" href="https://www.twobrothers.gr/el/properties/2588801" target="_blank" rel="noopener">
         <div class="ph" role="img" aria-label="Μεζονέτα, Χαλάνδρι"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2588801/1b5f74c13b59426b8b339f1861c36e44-thumb.jpg" alt="Μεζονέτα προς πώληση, Χαλάνδρι" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
         <div class="card-body">
           <p class="ctype">Μεζονέτα</p>
@@ -309,7 +301,7 @@ footer a.site{color:var(--gold2);text-decoration:none}
           <p class="cprice">€ 858.000</p>
         </div>
       </a>
-      <a class="card" href="https://www.twobrothers.gr/el/properties/2588656" target="_blank" rel="noopener">
+      <a class="card extra" href="https://www.twobrothers.gr/el/properties/2588656" target="_blank" rel="noopener">
         <div class="ph" role="img" aria-label="Μεζονέτα, Χαλάνδρι"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2588656/8397d340b9ac4b76b2e60c57e0bb9d66-thumb.jpg" alt="Μεζονέτα προς πώληση, Χαλάνδρι" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
         <div class="card-body">
           <p class="ctype">Μεζονέτα</p>
@@ -318,22 +310,13 @@ footer a.site{color:var(--gold2);text-decoration:none}
           <p class="cprice">€ 848.000</p>
         </div>
       </a>
-      <a class="card" href="https://www.twobrothers.gr/el/properties/2589484" target="_blank" rel="noopener">
+      <a class="card extra" href="https://www.twobrothers.gr/el/properties/2589484" target="_blank" rel="noopener">
         <div class="ph" role="img" aria-label="Πολυκατοικία/Κτίριο, Παράδεισος, Αγία Παρασκευή"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2589484/4b11bf2b441345a79c6504a1ee5cabf3-thumb.jpeg" alt="Πολυκατοικία/Κτίριο προς πώληση, Παράδεισος, Αγία Παρασκευή" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
         <div class="card-body">
           <p class="ctype">Πολυκατοικία/Κτίριο</p>
           <h3>Παράδεισος, Αγία Παρασκευή</h3>
           <div class="cmeta"><span>550 τ.μ.</span><span>Κωδ. 2589484</span></div>
           <p class="cprice">€ 815.000</p>
-        </div>
-      </a>
-      <a class="card" href="https://www.twobrothers.gr/el/properties/2577064" target="_blank" rel="noopener">
-        <div class="ph noimg" role="img" aria-label="Οικόπεδο, Μιχούλη, Γλυκά Νερά"></div>
-        <div class="card-body">
-          <p class="ctype">Οικόπεδο</p>
-          <h3>Μιχούλη, Γλυκά Νερά</h3>
-          <div class="cmeta"><span>1500 τ.μ.</span><span>Κωδ. 2577064</span></div>
-          <p class="cprice">€ 800.000</p>
         </div>
       </a>
       <a class="card extra" href="https://www.twobrothers.gr/el/properties/1364134" target="_blank" rel="noopener">
@@ -360,15 +343,6 @@ footer a.site{color:var(--gold2);text-decoration:none}
           <p class="ctype">Διαμέρισμα</p>
           <h3>Αιγάλεω</h3>
           <div class="cmeta"><span>129 τ.μ.</span><span>Κωδ. 2529865</span></div>
-          <p class="cprice">€ 750.000</p>
-        </div>
-      </a>
-      <a class="card extra" href="https://www.twobrothers.gr/el/properties/2718198" target="_blank" rel="noopener">
-        <div class="ph" role="img" aria-label="Βίλα, Μηλαδέζα, Βάρη - Βάρκιζα"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2718198/bd67e9b98c264aeb9e4b6c55a3bcd2f3-thumb.jpg" alt="Βίλα προς πώληση, Μηλαδέζα, Βάρη - Βάρκιζα" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
-        <div class="card-body">
-          <p class="ctype">Βίλα</p>
-          <h3>Μηλαδέζα, Βάρη - Βάρκιζα</h3>
-          <div class="cmeta"><span>252 τ.μ.</span><span>Κωδ. 2718198</span></div>
           <p class="cprice">€ 750.000</p>
         </div>
       </a>
@@ -399,15 +373,6 @@ footer a.site{color:var(--gold2);text-decoration:none}
           <p class="cprice">€ 700.000</p>
         </div>
       </a>
-      <a class="card extra" href="https://www.twobrothers.gr/el/properties/2467063" target="_blank" rel="noopener">
-        <div class="ph" role="img" aria-label="Μεζονέτα, Πλατεία Δημοκρατίας, Χολαργός"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2467063/be0ba4e0245f4132a1b8ae9d433bc718-thumb.jpg" alt="Μεζονέτα προς πώληση, Πλατεία Δημοκρατίας, Χολαργός" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
-        <div class="card-body">
-          <p class="ctype">Μεζονέτα</p>
-          <h3>Πλατεία Δημοκρατίας, Χολαργός</h3>
-          <div class="cmeta"><span>175 τ.μ.</span><span>Κωδ. 2467063</span></div>
-          <p class="cprice">€ 700.000</p>
-        </div>
-      </a>
       <a class="card extra" href="https://www.twobrothers.gr/el/properties/433876" target="_blank" rel="noopener">
         <div class="ph" role="img" aria-label="Μονοκατοικία, Βάρη, Βάρη - Βάρκιζα"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol433876/Thumb_c69cf5c8-41c0-4883-9f05-6dc95e043fd0.jpeg" alt="Μονοκατοικία προς πώληση, Βάρη, Βάρη - Βάρκιζα" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
         <div class="card-body">
@@ -424,15 +389,6 @@ footer a.site{color:var(--gold2);text-decoration:none}
           <h3>Βραχάτι, Βόχα</h3>
           <div class="cmeta"><span>254 τ.μ.</span><span>Κωδ. 2651757</span></div>
           <p class="cprice">€ 680.000</p>
-        </div>
-      </a>
-      <a class="card extra" href="https://www.twobrothers.gr/el/properties/724425" target="_blank" rel="noopener">
-        <div class="ph" role="img" aria-label="Μεζονέτα, Θρακομακεδόνες, Αχαρνές"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol724425/Thumb_5e1c39ce-ab22-4c02-b4be-3a65b7ae1ecc.jpeg" alt="Μεζονέτα προς πώληση, Θρακομακεδόνες, Αχαρνές" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
-        <div class="card-body">
-          <p class="ctype">Μεζονέτα</p>
-          <h3>Θρακομακεδόνες, Αχαρνές</h3>
-          <div class="cmeta"><span>269 τ.μ.</span><span>Κωδ. 724425</span></div>
-          <p class="cprice">€ 650.000</p>
         </div>
       </a>
       <a class="card extra" href="https://www.twobrothers.gr/el/properties/600554" target="_blank" rel="noopener">
@@ -498,15 +454,6 @@ footer a.site{color:var(--gold2);text-decoration:none}
           <p class="cprice">€ 600.000</p>
         </div>
       </a>
-      <a class="card extra" href="https://www.twobrothers.gr/el/properties/2662710" target="_blank" rel="noopener">
-        <div class="ph" role="img" aria-label="Μεζονέτα, Κυθηρίων - Πανί, Άλιμος"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2662710/8d45b06f50f14338b3e817f9307fd73e-thumb.jpeg" alt="Μεζονέτα προς πώληση, Κυθηρίων - Πανί, Άλιμος" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
-        <div class="card-body">
-          <p class="ctype">Μεζονέτα</p>
-          <h3>Κυθηρίων - Πανί, Άλιμος</h3>
-          <div class="cmeta"><span>110 τ.μ.</span><span>Κωδ. 2662710</span></div>
-          <p class="cprice">€ 595.000</p>
-        </div>
-      </a>
       <a class="card extra" href="https://www.twobrothers.gr/el/properties/2596647" target="_blank" rel="noopener">
         <div class="ph" role="img" aria-label="Μεζονέτα, Παράδεισος, Αγία Παρασκευή"><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2596647/f084db782c92401baa01d893ecb76fa2.jpeg" alt="Μεζονέτα προς πώληση, Παράδεισος, Αγία Παρασκευή" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
         <div class="card-body">
@@ -541,6 +488,15 @@ footer a.site{color:var(--gold2);text-decoration:none}
           <h3>Λόφος Σικελίας, Καλλιθέα</h3>
           <div class="cmeta"><span>140,5 τ.μ.</span><span>Κωδ. 2149301</span></div>
           <p class="cprice">€ 510.000</p>
+        </div>
+      </a>
+      <a class="card extra" href="https://www.twobrothers.gr/el/properties/2577064" target="_blank" rel="noopener">
+        <div class="ph noimg" role="img" aria-label="Οικόπεδο, Μιχούλη, Γλυκά Νερά"></div>
+        <div class="card-body">
+          <p class="ctype">Οικόπεδο</p>
+          <h3>Μιχούλη, Γλυκά Νερά</h3>
+          <div class="cmeta"><span>1500 τ.μ.</span><span>Κωδ. 2577064</span></div>
+          <p class="cprice">€ 800.000</p>
         </div>
       </a>
       </div>
