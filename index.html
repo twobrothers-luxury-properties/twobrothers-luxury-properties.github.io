@@ -98,7 +98,11 @@ section{padding:88px 0}
 .card:hover .ph img{transform:scale(1.04)}
 .ph.noimg img{display:none}
 .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
-.badge{position:absolute;top:10px;left:10px;background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 9px}
+.badge{position:absolute;z-index:2;top:10px;left:10px;background:var(--gold);color:var(--navy);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 9px}
+.vbtn{position:absolute;z-index:2;bottom:10px;right:10px;background:rgba(12,27,51,.88);color:#fff;font-size:.78rem;font-weight:700;padding:6px 11px;cursor:pointer;border:1px solid var(--gold)}.vbtn:hover{background:var(--gold);color:var(--navy)}
+.vmodal{position:fixed;inset:0;background:rgba(5,10,20,.88);display:none;align-items:center;justify-content:center;z-index:99}.vmodal.on{display:flex}
+.vmodal .vbox{position:relative;height:min(86vh,800px);aspect-ratio:9/16;max-width:94vw}.vmodal iframe{width:100%;height:100%;border:0}
+.vmodal .vx{position:absolute;top:-40px;right:0;background:none;border:0;color:#fff;font-size:2rem;cursor:pointer}
 .ctype{margin:0 0 4px;color:var(--gold);font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
 .card h3{font-size:1.08rem;color:var(--navy);font-family:var(--sans);font-weight:600;line-height:1.35}
 .cmeta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:.82rem;margin:8px 0 10px;flex-wrap:wrap}
@@ -186,7 +190,7 @@ footer a.site{color:var(--gold2);text-decoration:none}
       </div>
       <div class="grid" id="grid">
       <a class="card" href="https://www.twobrothers.gr/el/properties/2654525" target="_blank" rel="noopener">
-        <div class="ph" role="img" aria-label="Loft, Κυθηρίων - Πανί, Άλιμος"><span class="badge">Πισίνα</span><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2654525/5090631a80054b16887273ce7646dd12.jpg" alt="Loft προς πώληση, Κυθηρίων - Πανί, Άλιμος" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
+        <div class="ph" role="img" aria-label="Loft, Κυθηρίων - Πανί, Άλιμος"><span class="badge">Πισίνα</span><span class="vbtn" role="button" tabindex="0" data-v="zppQGqA9E8c" aria-label="Δείτε το βίντεο">▶ Βίντεο</span><img src="https://ilist-cdn.e-agents.cloud/appFol/appDetails/estatePhotos/fol2654525/5090631a80054b16887273ce7646dd12.jpg" alt="Loft προς πώληση, Κυθηρίων - Πανί, Άλιμος" loading="lazy" decoding="async" onerror="this.closest('.ph').classList.add('noimg')"></div>
         <div class="card-body">
           <p class="ctype">Loft</p>
           <h3>Κυθηρίων - Πανί, Άλιμος</h3>
@@ -567,6 +571,14 @@ document.getElementById('cform').addEventListener('submit',function(ev){
   var body='Ονοματεπώνυμο: '+v('name')+'\nΤηλέφωνο: '+v('phone')+'\nEmail: '+v('email')+'\nΕνδιαφέρομαι για: '+v('interest')+'\n\n'+v('message');
   window.location.href='mailto:info@twobrothers.gr?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
 });
+</script>
+<div class="vmodal" id="vmodal" aria-hidden="true"><div class="vbox"><button class="vx" type="button" aria-label="Κλείσιμο">×</button><div id="vslot" style="width:100%;height:100%"></div></div></div>
+<script>
+(function(){var m=document.getElementById('vmodal'),s=document.getElementById('vslot');
+function open(id){s.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen title="Βίντεο ακινήτου"></iframe>';m.classList.add('on')}
+function close(){m.classList.remove('on');s.innerHTML=''}
+document.querySelectorAll('.vbtn').forEach(function(b){function go(e){e.preventDefault();e.stopPropagation();open(b.dataset.v)}b.addEventListener('click',go);b.addEventListener('keydown',function(e){if(e.key==='Enter')go(e)})});
+m.addEventListener('click',function(e){if(e.target===m||e.target.classList.contains('vx'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});})();
 </script>
 </body>
 </html>
